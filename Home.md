@@ -1,1 +1,3 @@
-Welcome to the Iris-Data-Set-Project wiki!
+# Welcome
+
+My name is Brian Condon and this is college project investigating and analysing the Iris Data Set. 
