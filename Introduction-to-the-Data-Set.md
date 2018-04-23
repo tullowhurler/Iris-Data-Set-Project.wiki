@@ -1,4 +1,4 @@
-# Introduction to Iris Data Set
+# Introduction to the Iris Data Set
 
 The Iris flower data set or Fisher's Iris data set is a multivariate data set introduced by the British statistician and biologist Ronald Fisher in 1936 (1). Multivariate analysis involves observation and analysis of more than one statistical outcome variable at a time (2). This data set was first introduced as an example of linear discriminant analysis. Linear discriminant analysis is a form of statistical analysis that attempts to find a common theme or difference between 2 or more variables (3). This type of analysis has become extremely important in the development and amelioration of machine learning. 
 
