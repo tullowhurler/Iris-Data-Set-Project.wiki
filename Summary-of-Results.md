@@ -21,7 +21,14 @@ The fourth column of data I analysed contained the measurements in centimetres o
 ![https://github.com/tullowhurler/Iris-Data-Set-Project](https://github.com/tullowhurler/Iris-Data-Set-Project/blob/master/petal%20width.png)
 
 ## Species Analysis, Looking at specifically Petal Length and Width
-### Setosa Plant
 
-The 
+### Setosa Plant
+The mean Petal Length of the Setosa plant is 1.4cm.I found the mean Petal Width of the Setosa to be 0.2cm. I have included the histogram below documenting the range in values of the Petal Length. 
+
+![https://github.com/tullowhurler/Iris-Data-Set-Project](https://github.com/tullowhurler/Iris-Data-Set-Project/blob/master/Setosapl1.png)
+
+### Versicolor Plant 
+The mean Petal Length of the Versicolor plant is 4.2cm.I found the mean Petal Width of the Versicolor to be 1.3cm. I have included the histogram below documenting the range in values of the Petal Length.
+
+![https://github.com/tullowhurler/Iris-Data-Set-Project](https://github.com/tullowhurler/Iris-Data-Set-Project/blob/master/Versicopl.png)
 
