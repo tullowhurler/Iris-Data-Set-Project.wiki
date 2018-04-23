@@ -32,7 +32,7 @@ The mean Petal Length of the Versicolor plant is 4.2cm.I found the mean Petal Wi
 
 ![https://github.com/tullowhurler/Iris-Data-Set-Project](https://github.com/tullowhurler/Iris-Data-Set-Project/blob/master/Versicopl.png)
 
-###Virginica Plant
+### Virginica Plant
 The mean Petal Length of the Virginica plant is 5.5cm.I found the mean Petal Width of the Virginica to be 2.0cm. I have included the histogram below documenting the range in values of the Petal Length.
 
 ![https://github.com/tullowhurler/Iris-Data-Set-Project](https://github.com/tullowhurler/Iris-Data-Set-Project/blob/master/Virginpl.png)
